@@ -111,6 +111,7 @@ export default function Home() {
                   ["Clover webhook", "Accepting demo events"],
                   ["Merchant dashboard", "Available"],
                   ["Smart tab", "Route live"],
+                  ["Ops console", "New"],
                   ["Health check", "OK"],
                 ].map(([label, value]) => (
                   <div key={label} className="flex items-center justify-between gap-3 rounded-md border border-border/60 px-3 py-2">
@@ -129,6 +130,12 @@ export default function Home() {
                 className={buttonVariants({ variant: "outline", className: "w-full" })}
               >
                 View smart tab
+              </Link>
+              <Link
+                href="/ops"
+                className={buttonVariants({ variant: "outline", className: "w-full" })}
+              >
+                Open ops console
               </Link>
               </div>
             </CardContent>

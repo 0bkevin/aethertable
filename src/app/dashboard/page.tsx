@@ -134,6 +134,12 @@ export default function DashboardPage() {
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
+                href="/ops"
+                className={buttonVariants({ variant: "outline", className: "w-full" })}
+              >
+                Open ops console
+              </Link>
+              <Link
                 href="/api/health"
                 target="_blank"
                 rel="noreferrer"
